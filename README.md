@@ -84,6 +84,6 @@ The application is developed using HTML, CSS, JavaScript, PHP, and a relational 
 
 ---
 
-## 📌 Notes
+##  Notes
 - Database files and uploaded files are not included in this repository.
 - This project was developed as an academic web development project.
