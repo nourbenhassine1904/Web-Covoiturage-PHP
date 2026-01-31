@@ -1,0 +1,17 @@
+# Database
+*.sql
+database/*.sql
+
+# Uploads
+uploads/
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store

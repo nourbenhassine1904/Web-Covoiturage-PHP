@@ -1,0 +1,296 @@
+/* Variables */
+:root {
+  --primary: #ff69b4 !important; /* Rose vif */
+  --primary-dark: #ff1493 !important; /* Rose profond */
+  --secondary: #ff69b4 !important; /* Rose pour uniformité */
+  --secondary-dark: #ff1493 !important;
+  --light-bg: #f8f9fa;
+  --dark-text: #333333;
+  --light-text: #000000 !important; /* Changé en noir pour tout le texte */
+  --danger: #e74c3c;
+  --warning: #f39c12;
+  --gray: #6c757d;
+  --light-gray: #e9ecef;
+
+  /* Surcharge des variables Bootstrap */
+  --bs-primary: #ff69b4 !important;
+  --bs-primary-rgb: 255, 105, 180 !important;
+}
+
+/* Forcer les couleurs Bootstrap */
+.text-primary {
+  color: #ff69b4 !important; /* Logo reste rose */
+}
+
+.bg-primary {
+  background-color: #ff69b4 !important; /* Section "Prêt à rejoindre..." en rose */
+}
+
+.btn-primary {
+  background-color: #ff69b4 !important;
+  border-color: #ff69b4 !important;
+  color: #000000 !important; /* Texte des boutons en noir */
+}
+
+.btn-primary:hover, .btn-primary:focus {
+  background-color: #ff1493 !important;
+  border-color: #ff1493 !important;
+}
+
+.bg-info, .text-info {
+  background-color: #ff69b4 !important;
+  color: #ff69b4 !important;
+}
+
+/* Styles généraux */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #000000 !important; /* Texte général en noir */
+  background-color: var(--light-bg);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+  color: #000000 !important; /* Titres en noir */
+}
+
+p, span, small, .card-text {
+  color: #000000 !important; /* Paragraphes et petits textes en noir */
+}
+
+a {
+  color: #000000 !important; /* Liens en noir */
+  transition: color 0.2s;
+}
+
+a:hover {
+  color: #333333 !important; /* Légère variation au survol */
+  text-decoration: none;
+}
+
+/* Boutons personnalisés */
+.btn-light, .btn-success {
+  background-color: #f8f9fa !important; /* Fond clair pour les boutons */
+  border-color: #f8f9fa !important;
+  color: #000000 !important; /* Texte des boutons en noir */
+}
+
+.btn-light:hover, .btn-light:focus,
+.btn-success:hover, .btn-success:focus {
+  background-color: #e9ecef !important;
+  border-color: #e9ecef !important;
+  color: #000000 !important;
+}
+
+/* Header & Navbar */
+.navbar {
+  padding: 1rem 0;
+}
+
+.navbar-brand {
+  font-size: 1.5rem;
+  color: #000000 !important; /* Texte "CoVoiturage" en noir */
+}
+
+/* Hero section (Accueil) */
+.hero-section {
+  background-color: #ff69b4 !important; /* Fond rose */
+  padding: 4rem 0;
+  color: #000000 !important; /* Texte en noir */
+  border-radius: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.hero-section h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #000000 !important;
+}
+
+.hero-section p {
+  color: #000000 !important;
+}
+
+/* Cards */
+.card {
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  border: none;
+  transition: transform 0.3s, box-shadow 0.3s;
+  margin-bottom: 1.5rem;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.card-header {
+  background-color: #fff;
+  border-bottom: 1px solid var(--light-gray);
+  font-weight: 600;
+}
+
+.card-body {
+  color: #000000 !important; /* Texte des cartes en noir */
+}
+
+/* Formulaires */
+.form-container {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.form-label {
+  font-weight: 500;
+  color: #000000 !important;
+}
+
+.form-control:focus {
+  border-color: #ff69b4 !important;
+  box-shadow: 0 0 0 0.25rem rgba(255, 105, 180, 0.25) !important;
+}
+
+/* Tables */
+.table th {
+  font-weight: 600;
+  background-color: var(--light-bg);
+  color: #000000 !important;
+}
+
+/* Footer */
+footer {
+  margin-top: 3rem;
+  padding-top: 3rem;
+  padding-bottom: 1rem;
+  background-color: #343a40 !important; /* Garder le fond sombre */
+}
+
+footer, footer p, footer a, footer small, .text-light {
+  color: #ffffff !important; /* Texte en blanc dans le footer pour lisibilité */
+}
+
+/* Trajets */
+.trajet-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.trajet-price {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: #ff69b4 !important;
+  color: #000000 !important; /* Texte en noir */
+  padding: 0.5rem 1rem;
+  border-radius: 2rem;
+  font-weight: 600;
+}
+
+.trajet-details {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.trajet-details i {
+  color: #ff69b4 !important; /* Icônes en rose */
+  margin-right: 0.5rem;
+  width: 20px;
+  text-align: center;
+}
+
+.trajet-card .fa-arrow-right {
+  color: #ff69b4 !important;
+}
+
+/* Profile */
+.profile-header {
+  background: linear-gradient(135deg, #ff69b4, #ff1493) !important;
+  color: #000000 !important; /* Texte en noir */
+  padding: 2rem;
+  border-radius: 0.5rem 0.5rem 0 0;
+}
+
+.profile-avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 4px solid white;
+  background-color: #e9ecef;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 3rem;
+  color: var(--gray);
+}
+
+.profile-content {
+  background: white;
+  padding: 2rem;
+  border-radius: 0 0 0.5rem 0.5rem;
+  color: #000000 !important;
+}
+
+/* Badges & status */
+.badge-confirmed {
+  background-color: #ff69b4 !important;
+  color: #000000 !important;
+}
+
+.badge-pending {
+  background-color: var(--warning);
+  color: #000000 !important;
+}
+
+.badge-rejected {
+  background-color: var(--danger);
+  color: #000000 !important;
+}
+
+/* Input groups avec icônes */
+.input-icon {
+  position: relative;
+}
+
+.input-icon i {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  left: 1rem;
+  color: var(--gray);
+}
+
+.input-icon input {
+  padding-left: 2.5rem;
+}
+
+/* Style de séparateur pour itinéraire */
+.route-separator {
+  width: 2px;
+  height: 40px;
+  background-color: #ff69b4 !important;
+  margin: 0 1rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-section {
+      padding: 2rem 0;
+  }
+  
+  .hero-section h1 {
+      font-size: 2rem;
+  }
+  
+  .form-container {
+      padding: 1.5rem;
+  }
+  
+  .profile-avatar {
+      width: 90px;
+      height: 90px;
+      font-size: 2.5rem;
+  }
+}
